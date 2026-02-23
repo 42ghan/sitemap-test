@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://example.com/blog/getting-started</loc>
+    <loc>https://42ghan.github.io/sitemap-test/blog/getting-started</loc>
     <lastmod>2026-02-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/blog/tips-and-tricks</loc>
+    <loc>https://42ghan.github.io/sitemap-test/blog/tips-and-tricks</loc>
     <lastmod>2026-02-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://example.com/blog/advanced-guide</loc>
+    <loc>https://42ghan.github.io/sitemap-test/blog/advanced-guide</loc>
     <lastmod>2026-02-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://example.com/blog/case-study</loc>
+    <loc>https://42ghan.github.io/sitemap-test/blog/case-study</loc>
     <lastmod>2026-02-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://example.com/blog/changelog</loc>
+    <loc>https://42ghan.github.io/sitemap-test/blog/changelog</loc>
     <lastmod>2026-02-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>

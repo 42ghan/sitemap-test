@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap>
-    <loc>https://example.com/sitemap-blog.xml</loc>
+    <loc>https://42ghan.github.io/sitemap-test/sitemap-blog.xml</loc>
     <lastmod>2026-02-23</lastmod>
   </sitemap>
   <sitemap>
-    <loc>https://example.com/sitemap-products.xml</loc>
+    <loc>https://42ghan.github.io/sitemap-test/sitemap-products.xml</loc>
     <lastmod>2026-02-23</lastmod>
   </sitemap>
   <sitemap>
-    <loc>https://example.com/sitemap-docs.xml</loc>
+    <loc>https://42ghan.github.io/sitemap-test/sitemap-docs.xml</loc>
     <lastmod>2026-02-23</lastmod>
   </sitemap>
 </sitemapindex>
